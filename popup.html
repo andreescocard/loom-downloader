@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Loom MP4 Downloader</title>
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  <body>
+    <main class="popup">
+      <header class="header">
+        <div class="logo" aria-hidden="true">
+          <svg viewBox="0 0 24 24" role="img">
+            <path d="M12 3v11m0 0 4-4m-4 4-4-4M5 17v2a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-2" />
+          </svg>
+        </div>
+        <div>
+          <h1>Loom MP4 Downloader</h1>
+          <p class="eyebrow">Save the video in this tab</p>
+        </div>
+      </header>
+
+      <section id="video" class="video" hidden>
+        <span class="label">Ready to download</span>
+        <p id="video-title" class="video-title"></p>
+      </section>
+
+      <button id="download" class="download" type="button" disabled>
+        <span class="spinner" aria-hidden="true"></span>
+        <span class="button-label">Download MP4</span>
+      </button>
+
+      <p id="status" class="status" role="status" aria-live="polite">Checking this tab…</p>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>
